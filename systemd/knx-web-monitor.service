@@ -1,0 +1,14 @@
+[Unit]
+Description=Monitor KNX web (estado + telegramas)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+# Ejecuta como root si se usan los LEDs GPIO (o pon User=<usuario> del grupo gpio).
+WorkingDirectory=/opt/knx-web-monitor
+ExecStart=/usr/bin/python3 /opt/knx-web-monitor/knx_web_monitor.py /opt/knx-web-monitor/config.json
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

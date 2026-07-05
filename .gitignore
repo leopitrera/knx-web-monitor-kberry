@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+config.json
+knx_ga.json
+knx_proyecto.knxproj
+telegramas_knx.csv
+*.bak
+*.bak-*

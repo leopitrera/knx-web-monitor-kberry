@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Monitor KNX (Web)
+Comment=Interfaz web del monitor KNX, estado del sistema y escaneo de red
+Exec=chromium --app=http://localhost:8080/
+Terminal=false
+Type=Application
+Icon=web-browser
+Categories=Network;Utility;

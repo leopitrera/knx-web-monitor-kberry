@@ -1,0 +1,29 @@
+{
+  "http_port": 8080,
+  "csv_max": 5000,
+
+  "interface": {
+    "monitor_bin": "/home/pi/kdrive-monitor/rpi-monitor",
+    "workdir": "/home/pi/kdrive-monitor",
+    "reopen_leds": 15,
+    "reopen_monitor": 45
+  },
+
+  "status": {
+    "leds": true,
+    "internet_probe_host": "8.8.8.8",
+    "internet_probe_port": 53,
+    "dns_probe_name": "example.com",
+    "local_probe_host": "",
+    "raspberry_connect_command": ["rpi-connect", "status"],
+    "raspberry_connect_user": "",
+    "active_high": true,
+    "pins": {
+      "raspberry": 5,
+      "local_network": 6,
+      "internet": 16,
+      "raspberry_connect": 13,
+      "knx": 26
+    }
+  }
+}
