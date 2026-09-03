@@ -21,8 +21,8 @@ HEXRE = re.compile(r'^[0-9a-fA-F]{4}\s+((?:[0-9A-Fa-f]{2}\s+)+)')
 
 class Backend:
     def __init__(self, cfg, on_cemi, set_bus, get_mode=None, log=print):
-        self.bin = cfg.get("monitor_bin", "/home/sp4c10/kdrive-monitor/rpi-monitor")
-        self.workdir = cfg.get("workdir", "/home/sp4c10/kdrive-monitor")
+        self.bin = cfg.get("monitor_bin", "/home/pi/kdrive-monitor/rpi-monitor")
+        self.workdir = cfg.get("workdir", "/home/pi/kdrive-monitor")
         self.reopen_leds = int(cfg.get("reopen_leds", 15))
         self.reopen_mon = int(cfg.get("reopen_monitor", 45))
         self.on_cemi = on_cemi
